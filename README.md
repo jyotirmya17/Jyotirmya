@@ -10,9 +10,11 @@
 
 Welcome to my GitHub! I am a passionate **Full-Stack Developer** focused on building innovative, scalable, and visually stunning web applications. I love bridging the gap between complex engineering and beautiful design.
 
-*   🚀 **Currently working on:** [FinSight](https://github.com/jyotirmya17/FinSight) - An AI-powered financial insights platform.
-*   🧠 **Currently learning:** Advanced System Design, Cloud Architecture, and Machine Learning optimizations.
-*   💬 **Ask me about:** React, Node.js, Frontend Architecture, and UI/UX.
+*   🚀 **Currently Building:** 
+    * [**FinSight**](https://github.com/jyotirmya17/FinSight) - An AI-powered financial expense tracker and insights platform.
+    * [**Linklytics**](https://github.com/jyotirmya17/Linklytics) - A powerful link tracking and traffic analytics solution for creators.
+*   🧠 **Currently learning:** Advanced System Design, Cloud Architecture, and Performance Optimization.
+*   💬 **Ask me about:** React, Next.js, Node.js, Frontend Architecture, and UI/UX.
 *   ⚡ **Fun Fact:** I believe code should be as elegantly designed as the interfaces it powers.
 
 ---
@@ -86,13 +88,30 @@ Welcome to my GitHub! I am a passionate **Full-Stack Developer** focused on buil
 
 ---
 
-## 🎯 Top Projects
+## 🎯 Featured Projects
 
-<div align="center">
-  <a href="https://github.com/jyotirmya17/FinSight">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jyotirmya17&repo=FinSight&theme=omni&hide_border=true&bg_color=0D1117" alt="FinSight Repo" />
-  </a>
-</div>
+<table align="center" style="border-collapse: collapse;">
+  <tr>
+    <td width="50%" align="center">
+      <h3><a href="https://github.com/jyotirmya17/FinSight">💸 FinSight</a></h3>
+      <p>A full-stack, AI-powered financial tracking platform with live dashboards and high-fidelity UI.</p>
+      <code>Next.js</code> <code>React</code> <code>TailwindCSS</code> <code>Vercel</code>
+      <br/><br/>
+      <a href="https://github.com/jyotirmya17/FinSight">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=jyotirmya17&repo=FinSight&theme=omni&hide_border=true&bg_color=0D1117" alt="FinSight Repo" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <h3><a href="https://github.com/jyotirmya17/Linklytics">🔗 Linklytics</a></h3>
+      <p>A high-performance link tracking and traffic analysis solution tailored for YouTubers and creators.</p>
+      <code>Node.js</code> <code>MongoDB</code> <code>React</code> <code>Express</code>
+      <br/><br/>
+      <a href="https://github.com/jyotirmya17/Linklytics">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=jyotirmya17&repo=Linklytics&theme=omni&hide_border=true&bg_color=0D1117" alt="Linklytics Repo" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
